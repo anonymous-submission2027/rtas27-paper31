@@ -1,0 +1,12 @@
+services:
+  ros_preempt_mc:
+    build: .
+    volumes:
+      - ./src:/ros_ws/src
+      - ./results:/ros_ws/results
+      - /sys/fs/cgroup:/sys/fs/cgroup:rw
+    stdin_open: true
+    tty: true
+    privileged: true
+    pid: host
+    cgroup: "host"

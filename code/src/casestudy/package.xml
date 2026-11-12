@@ -1,0 +1,30 @@
+<?xml version="1.0"?>
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
+<package format="3">
+  <name>casestudy</name>
+  <version>0.0.1</version>
+  <description>
+    Case-study binaries for the Physics-Aware Mixed-Criticality Executor.
+    Each binary declares an MC taskset against the casestudy_tools harness,
+    runs spin, and writes a results/&lt;name&gt;/&lt;file&gt;_preempt.json log.
+    Currently: casestudy_mc — a two-chain HI/LO taskset with a physics-event
+    schedule that toggles requested_close.
+  </description>
+  <maintainer email="anonymous@example.com">anonymous</maintainer>
+  <license>TODO: License declaration</license>
+
+  <buildtool_depend>ament_cmake</buildtool_depend>
+
+  <depend>rclcpp</depend>
+  <depend>std_msgs</depend>
+  <depend>simple_timer</depend>
+  <depend>preempt_executor</depend>
+  <depend>casestudy_tools</depend>
+
+  <test_depend>ament_lint_auto</test_depend>
+  <test_depend>ament_lint_common</test_depend>
+
+  <export>
+    <build_type>ament_cmake</build_type>
+  </export>
+</package>
